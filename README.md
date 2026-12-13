@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Abdullah Khalid 👋
 
-<!--
-**abdullahntu2025-create/abdullahntu2025-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BS Artificial Intelligence student at **National Textile University, Faisalabad**.
 
-Here are some ideas to get you started:
+## What I'm doing
+- 🎓 Learning AI, programming, and networking
+- 🛠️ Building small projects and uploading them here
+- 📚 Keeping a public learning log
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently learning
+- Python
+- Data Communication and Networks
+- Git and GitHub
+- DSA
+
+## Connect with me
+- [LinkedIn](https://www.linkedin.com/in/muhammad-abdullah-khalid6/)
+
+---
+⭐ Follow my profile to see my projects as I build them.
